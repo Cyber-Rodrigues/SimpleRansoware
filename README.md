@@ -82,13 +82,13 @@ responsabilidades entre módulos.
 1.  Clone este repositório:
 
     ``` bash
-    git clone https://github.com/max1337xyz/SimpleRansoware
+    git clone https://github.com/Cyber-Rodrigues/SimpleRansoware
     ```
 
 2.  Entre na pasta do projeto:
 
     ``` bash
-    cd https://github.com/max1337xyz/SimpleRansoware
+    cd https://github.com/Cyber-Rodrigues/SimpleRansoware
     ```
 
 3.  Instale as dependências utilizadas pelo projeto. Por exemplo, para a
